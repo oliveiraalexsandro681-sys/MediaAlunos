@@ -1,0 +1,10 @@
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.Form1.resources
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.Properties.Resources.resources
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.csproj.GenerateResource.cache
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\bin\Debug\MediaAluno.exe.config
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\bin\Debug\MediaAluno.exe
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\bin\Debug\MediaAluno.pdb
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.exe
+C:\Users\DELL\source\repos\MediaAprovacao\MediaAluno\obj\Debug\MediaAluno.pdb
